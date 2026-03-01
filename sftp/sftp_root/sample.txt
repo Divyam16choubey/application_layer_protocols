@@ -1,0 +1,2 @@
+This is a sample file on the SFTP server.
+Use 'get sample.txt local.txt' to download it.
